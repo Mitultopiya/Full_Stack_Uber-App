@@ -1,4 +1,4 @@
-# 🚗 Full Stack Uber Clone 🚖
+# 🚗 Full Stack Uber App 🚖
 
 ## 💡 Description
 
